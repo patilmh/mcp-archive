@@ -8,8 +8,14 @@ PAPER_DIR = "papers"
 
 # Initialize FastMCP server
 # mcp = FastMCP("research", port=8001)
-# Stateless server (no session persistence)
-mcp = FastMCP("research", stateless_http=True)
+
+# Initialize Stateless server (no session persistence)
+mcp = FastMCP(
+    "research",
+    stateless_http=True,
+    host="0.0.0.0",
+    port=int(os.environ.get("PORT", 8000))
+)
 
 @mcp.tool()
 def search_papers(topic: str, max_results: int = 5) -> List[str]:
