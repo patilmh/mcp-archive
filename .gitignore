@@ -1,6 +1,7 @@
 .venv
 papers
 results.txt
+mcp_summary.md
 
 # Secrets and environment variables
 .env

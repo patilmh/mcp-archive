@@ -630,7 +630,7 @@ dependencies = [
 requires-dist = [
     { name = "anthropic", specifier = ">=2.23.0" },
     { name = "arxiv", specifier = ">=2.2.0" },
-    { name = "mcp", specifier = ">=1.7.1" },
+    { name = "mcp", specifier = ">=1.2,<2" },
     { name = "nest-asyncio", specifier = ">=1.6.0" },
     { name = "python-dotenv", specifier = ">=1.1.0" },
 ]
