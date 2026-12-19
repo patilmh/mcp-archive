@@ -1,0 +1,28 @@
+{
+    "mcpServers": {
+        
+        "filesystem": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "."
+            ]
+        },
+        
+        "research": {
+            "type": "http",
+            "url": "http://localhost:8000/mcp",
+            "command": "uv",
+            "args": ["run", "research_server.py"]
+        },
+        
+        "fetch": {
+            "type": "stdio",
+            "command": "uvx",
+            "args": ["--with", "mcp<2", "mcp-server-fetch"]
+        }
+    }
+}
+  
