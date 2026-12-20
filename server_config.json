@@ -13,7 +13,7 @@
         
         "research": {
             "type": "http",
-            "url": "http://localhost:8000/mcp",
+            "url": "https://mcp-archive.onrender.com/mcp",
             "command": "uv",
             "args": ["run", "research_server.py"]
         },
